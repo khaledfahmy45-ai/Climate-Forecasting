@@ -1,3 +1,4 @@
+Epsilon AI, https://epsilonaiglobal.com
 # 1-Step Ahead Time Series Forecaster (TensorFlow GRU + Streamlit)
 
 An end-to-end deep learning capstone project that trains a **GRU (Gated Recurrent Unit)** model in TensorFlow on hourly Jena Climate observations (`T (degC)`, `p (mbar)`, `rh (%)`), benchmarks it against a naive persistence baseline (`y_{t-1}`), and serves live 1-step forecasts via **Streamlit Community Cloud**.
